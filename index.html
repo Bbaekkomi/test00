@@ -104,30 +104,35 @@
         .adjust-btn:hover { background: #222222; border-color: #555555; color: #ffffff; }
 
         @media (max-width: 768px) {
-            html { font-size: clamp(14px, 3.2vw, 17px); }
-            body { padding: 0.6rem 0.55rem 1.4rem 0.55rem; }
+            html { font-size: clamp(13px, 2.9vw, 16px); }
+            body { padding: 0.6rem 0.5rem 1.4rem 0.5rem; }
             .clock { font-size: 1.65rem; }
             .eta-value { font-size: 1.2rem; }
             .eta-label, .eta-sub { font-size: 0.72rem; }
-            input { padding: 0.34rem 0.2rem; font-size: 0.85rem; }
-            .wait-wrap { padding: 0.24rem 0.4rem; font-size: 0.78rem; }
-            .wait-wrap input { width: 2.8rem; font-size: 0.82rem; }
-            .copy-eta-btn, .reset-btn { padding: 0.45rem 0.5rem; font-size: 0.8rem; }
-            .header-container { font-size: 0.72rem; padding-right: 1.55rem; }
-            .add-btn { width: 1.45rem; height: 1.3rem; font-size: 0.85rem; }
+            input,
+            .wait-wrap input,
+            .rally-time-box input,
+            .target-inputs input,
+            .depart-entry input { font-size: 16px; }
+            input { padding: 0.28rem 0.16rem; }
+            .wait-wrap { padding: 0.2rem 0.35rem; font-size: 0.78rem; }
+            .wait-wrap input { width: 3.3rem; padding: 0.16rem; }
+            .copy-eta-btn, .reset-btn { padding: 0.42rem 0.5rem; font-size: 0.8rem; }
+            .header-container { font-size: 0.72rem; padding-right: 1.5rem; }
+            .add-btn { width: 1.4rem; height: 1.25rem; font-size: 0.85rem; }
             .enemy-title { font-size: 0.78rem; padding-right: 5.5rem; }
-            .add-btn-enemy { width: 1.5rem; height: 1.3rem; font-size: 0.85rem; }
-            .copy-all-btn, .apply-all-btn { height: 1.3rem; padding: 0 0.45rem; font-size: 0.7rem; }
-            .copy-all-btn { right: 2.25rem; }
-            .apply-all-btn { right: 4.55rem; }
-            .ally-chk, .enemy-chk { transform: scale(1.1); }
-            .ally-timer, .timer-display, .arrival-utc { font-size: 0.72rem; opacity: 1; }
-            .rally-time-box input { width: 2.1rem; padding: 0.25rem 0.1rem; font-size: 0.78rem; }
+            .add-btn-enemy { width: 1.45rem; height: 1.25rem; font-size: 0.85rem; }
+            .copy-all-btn, .apply-all-btn { height: 1.25rem; padding: 0 0.42rem; font-size: 0.7rem; }
+            .copy-all-btn { right: 2.2rem; }
+            .apply-all-btn { right: 4.45rem; }
+            .ally-chk, .enemy-chk { transform: scale(1.08); }
+            .ally-timer, .timer-display, .arrival-utc { font-size: 0.7rem; opacity: 1; }
+            .rally-time-box input { width: 2.5rem; padding: 0.18rem 0.1rem; }
+            .target-inputs input { width: 2.8rem; padding: 0.18rem 0.1rem; }
             .depart-header { font-size: 0.8rem; }
-            .target-inputs input { width: 2.5rem; padding: 0.26rem 0.12rem; font-size: 0.82rem; }
             .mini-btn { padding: 0.28rem 0.5rem; font-size: 0.74rem; }
             .depart-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.35rem 0.45rem; }
-            .depart-entry input { padding: 0.3rem 0.18rem; font-size: 0.8rem; }
+            .depart-entry input { padding: 0.22rem 0.15rem; }
             .depart-out { font-size: 0.82rem; }
         }
     </style>
@@ -214,7 +219,7 @@
     </div>
 
     <script>
-        const DATA_KEY = 'alliance_utc_controller_v9';
+        const DATA_KEY = 'alliance_utc_controller_v10';
         const PET_DURATION = 7200000;
         const RALLY_WAIT_SEC = 300; // 집결 5분
 
